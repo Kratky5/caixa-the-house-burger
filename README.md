@@ -2,6 +2,18 @@
 
 Sistema de gestão feito sob medida para a **The House Burger**, hamburgueria delivery em Siqueira Campos‑PR. Roda no celular, numa página só, e cobre o dia a dia da loja: pedidos, caixa, custos, estoque e clientes.
 
+## Telas
+
+*(capturas com dados de exemplo, nomes de clientes fictícios)*
+
+| Início | Novo pedido | Cupom | Estoque |
+|:-:|:-:|:-:|:-:|
+| <img src="docs/1-inicio.png" width="200"> | <img src="docs/2-novo-pedido.png" width="200"> | <img src="docs/3-cupom.png" width="200"> | <img src="docs/4-estoque.png" width="200"> |
+
+| Relatórios | Clientes | Cardápio e custos | Modo escuro |
+|:-:|:-:|:-:|:-:|
+| <img src="docs/5-relatorios.png" width="200"> | <img src="docs/6-clientes.png" width="200"> | <img src="docs/7-cardapio.png" width="200"> | <img src="docs/8-modo-escuro.png" width="200"> |
+
 ## O que ele faz
 
 - **Novo pedido tocando nos lanches**: adicionais escolhidos por lanche, observações rápidas pela ficha de cada lanche ("sem cebola", "sem tomate"…), taxa de entrega, troco e cupom de 58 mm.
